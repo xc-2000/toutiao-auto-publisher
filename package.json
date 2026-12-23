@@ -13,6 +13,6 @@
     "node": ">=20"
   },
   "dependencies": {
-    "jsdom": "^26.1.0"
+    "jsdom": "^31.3.0"
   }
 }
